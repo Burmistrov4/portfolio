@@ -32,7 +32,7 @@ export const PROJECT_DETAILS: ProjectDetail[] = [
     key: 'inces-lms',
     featured: true,
     year: '2026 — en curso',
-    role: 'Desarrollo full-stack · equipo de 4 estudiantes · proyecto académico (IUTEPI)',
+    role: 'Desarrollo full-stack · proyecto individual · proyecto académico (IUTEPI)',
     tagline: 'Plataforma de gestión académica para el INCES La Isabelica',
     problem:
       'El Centro de Formación Socialista Nacional de Soldadura "Rafael Urdaneta" gestiona inscripciones, cupos, cuadrante de horarios, asistencia y calificaciones con planillas y herramientas genéricas que no se adaptan a sus reglas. La información se dispersa y cada proceso depende de trabajo manual.',
@@ -51,7 +51,7 @@ export const PROJECT_DETAILS: ProjectDetail[] = [
       { tech: 'OpenAPI 3.1', note: 'el contrato se genera desde el mismo esquema que valida: documentación y código no se desincronizan.' },
     ],
     contribution:
-      'Formo parte del equipo de desarrollo (cuatro estudiantes con tutoría académica). Trabajé en el diseño del modelo de datos, la API con validación por esquemas, la integración de autenticación y almacenamiento, y en las pruebas automatizadas.',
+      'Desarrollo el sistema yo solo, de punta a punta y con supervisión académica mínima: diseño del modelo de datos, API con validación por esquemas, integración de autenticación y almacenamiento, aplicación Flutter y pruebas automatizadas.',
     evidence: [
       'Repositorio con README de estado, migraciones versionadas y suites de pruebas.',
       'Contrato OpenAPI 3.1 versionado junto al código.',

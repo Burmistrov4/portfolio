@@ -1,11 +1,10 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
 cv:
   name: Lorenzo Roca
-  headline: Estudiante de Análisis de Sistemas (5.º semestre) · Desarrollo Full-Stack y Soporte TI
+  headline: Estudiante de Análisis de Sistemas | Desarrollo de Software | Soporte TI
   location: Valencia, Carabobo, Venezuela
   email: lorenzoroca333@gmail.com
   phone: "+584124661379"
-  photo: profile.png
   website: https://lorenzoroca.vercel.app/
   social_networks:
     - network: LinkedIn
@@ -13,83 +12,93 @@ cv:
     - network: GitHub
       username: Burmistrov4
   sections:
-    Perfil Profesional:
-      - Estudiante de 5.º semestre de Análisis de Sistemas en el IUTEPI con experiencia desde 2021 en soporte técnico de hardware y software y desarrollo de cuatro sistemas completos. Trabajo con **Python, TypeScript, React, Next.js, FastAPI, Flutter y PostgreSQL/MySQL**, aplicando validación por esquemas, autenticación JWT y pruebas automatizadas. Disponibilidad inmediata presencial, híbrida o remota.
-    Experiencia Técnica:
+    Resumen Profesional:
+      - Estudiante de 5.º semestre de Análisis de Sistemas en el IUTEPI, con experiencia técnica construida desde 2021 — soporte y mantenimiento de equipos de forma independiente y el desarrollo de cuatro proyectos de software reales — una plataforma logística desplegada y en uso, un sistema de gestión académica para el INCES con base de datos y pruebas, un sistema de ferretería y una plataforma de préstamos. Trabajo con **Python, TypeScript, React, Next.js, FastAPI, PostgreSQL/MySQL, Git** y despliegue, además de diagnóstico de equipos, sistemas operativos y redes. Busco mi primera oportunidad laboral formal. Disponibilidad inmediata, presencial o remota.
+    Experiencia Técnica y Proyectos:
       - company: Proyectos independientes
         position: Soporte Técnico y Mantenimiento de Hardware
         start_date: 2021-01
         end_date: present
         location: Valencia, Carabobo
         highlights:
-          - Diagnóstico estructurado de fallas de hardware y software en PC y laptops, mantenimiento preventivo y reemplazo de componentes.
-          - Instalación y configuración de sistemas operativos Windows y Linux, redes locales y atención directa a usuarios.
-    Proyectos Destacados:
-      - name: "[INCES LMS — Sistema de Gestión Académica](https://lorenzoroca.vercel.app)"
+          - Diagnóstico y mantenimiento de computadoras y laptops — revisión de componentes, fallas de hardware y software, mantenimiento preventivo.
+          - Instalación y configuración de sistemas operativos y ajustes según las necesidades del usuario.
+          - Atención a usuarios y aplicación de diagnóstico estructurado para identificar causas antes de corregir.
+      - company: "[Sistema de Gestión Académica (INCES LMS)](https://lorenzoroca.vercel.app/#proyectos)"
+        position: Proyecto de grado · IUTEPI
         date: 2026 – presente
-        location: Proyecto académico · IUTEPI
         highlights:
-          - LMS para el CFS Nacional de Soldadura Rafael Urdaneta (INCES La Isabelica) desarrollado en equipo de 4 estudiantes con tutoría académica.
-          - "**Stack:** Flutter/Dart, API Node.js/TypeScript (Fastify + Zod), Supabase/PostgreSQL (RLS y triggers), JWT y Cloudflare R2 con URLs prefirmadas."
-          - Contrato OpenAPI 3.1 generado desde esquemas, migraciones SQL versionadas y pruebas automatizadas de frontend, backend y base de datos.
-      - name: "[Vzla Cargo Hub — Plataforma de Gestión Logística](https://lorenzoroca.vercel.app)"
+          - LMS y sistema de gestión para el CFS Nacional de Soldadura Rafael Urdaneta (INCES La Isabelica), desarrollado **de forma individual, de punta a punta**, con supervisión académica mínima.
+          - "**Stack:** Flutter/Dart, API Node.js/TypeScript (Fastify + Zod), Supabase/PostgreSQL con RLS y triggers, Supabase Auth (JWT) y Cloudflare R2 con URLs prefirmadas."
+          - Pruebas automatizadas de frontend, backend y base de datos; contrato OpenAPI 3.1 generado desde los esquemas; migraciones SQL versionadas.
+      - company: "[Plataforma de Gestión Logística (Vzla Cargo Hub)](https://lorenzoroca.vercel.app/#proyectos)"
+        position: Proyecto independiente · En producción
         date: Abr – Sep 2026
-        location: Proyecto independiente · En producción
         highlights:
-          - Aplicación web desplegada y en uso para cotización de envíos marítimos y aéreos según peso, volumen y reglas por courier.
-          - Frontend en **Next.js/TypeScript** (Vercel) y backend desacoplado en **Python/FastAPI** sobre Supabase con validaciones y pruebas.
-      - name: "[TechLoan — Reservas y Préstamos de Tecnología](https://lorenzoroca.vercel.app)"
+          - Plataforma web de cotización de envíos marítimos y aéreos, desplegada y en uso.
+          - Frontend Next.js/TypeScript y backend Python/FastAPI con Supabase — lógica de fletes por peso, volumen y reglas de couriers; validaciones y pruebas.
+      - company: "[Gestión de Reservas y Préstamos de Tecnología (TechLoan)](https://lorenzoroca.vercel.app/#proyectos)"
+        position: Proyecto académico · Programación III
         date: Oct 2026
-        location: Proyecto académico · Programación III
         highlights:
-          - Sistema de reservas sin solapamientos en **Python/Flask 3.1, SQLite3 y Jinja2** con panel de indicadores y registro de auditoría.
-          - Arquitectura por capas, hash de contraseñas con **scrypt**, tokens CSRF, control por roles y pruebas de integración.
-      - name: "[Adrialga — Sistema de Gestión para Ferretería](https://lorenzoroca.vercel.app)"
+          - Plataforma de reservas y préstamos de recursos tecnológicos con panel de indicadores, historial y registro de auditoría.
+          - Python/Flask 3.1 con SQLite3 y Jinja2 — seguridad con scrypt, token CSRF y permisos por rol; arquitectura por capas y pruebas de integración.
+      - company: "[Sistema de Gestión para Ferretería (Adrialga)](https://lorenzoroca.vercel.app/#proyectos)"
+        position: Proyecto académico · Análisis de Sistemas II
         date: Sep – Oct 2026
-        location: Proyecto académico · Análisis de Sistemas II
         highlights:
-          - Módulos de POS, caja, inventario y proveedores con transacciones, pruebas y documentación por fases.
-          - Frontend en **Flutter**, backend en **Node.js/Express** con Prisma sobre **MySQL** y microservicio en **Python/FastAPI**.
-    Formación:
+          - Módulos de POS, caja, inventario y proveedores — transacciones, pruebas y documentación por fases.
+          - Frontend Flutter; backend Node.js/Express con Prisma sobre MySQL; microservicio Python/FastAPI.
+    Formación Académica:
       - institution: IUTEPI (Instituto Universitario de Tecnología)
-        area: Análisis de Sistemas (5.º semestre, en curso)
+        area: Análisis de Sistemas
         degree: TSU
-        date: en curso
+        date: 5.º semestre, en curso
         location: Valencia, Carabobo
-      - institution: Instituto Keys
-        area: Ensamblaje de Computadoras y Redes Informáticas (6 meses)
-        degree: Certificación
-        date: completado
-        location: Valencia, Carabobo
-    Habilidades e Idiomas:
-      - label: Lenguajes y Frontend
-        details: Python, TypeScript, JavaScript, Dart, C#, SQL, HTML, CSS, React, Next.js, Flutter, Tailwind CSS, Three.js
-      - label: Backend y Datos
-        details: FastAPI, Node.js, Fastify, Express, Flask, REST APIs, OpenAPI 3.1, JWT, PostgreSQL, MySQL, SQLite, Supabase (RLS), Prisma
-      - label: Infraestructura y Soporte
-        details: Git, GitHub, Vercel, Cloudflare R2, Docker, Windows, Linux, redes informáticas, diagnóstico de hardware
-      - label: Idiomas y Disponibilidad
-        details: Español (nativo) · Inglés (B2 técnico y conversacional) · Disponibilidad inmediata (presencial, híbrido o remoto)
+      - institution: U.E. Ana María Campos
+        area: Bachiller en Ciencias
+        date: "2018"
+    Formación Complementaria:
+      - bullet: Ensamblaje de Computadoras y Redes Informáticas — Instituto Keys (6 meses).
+      - bullet: Computación Básica — Centro de Contadores (4 meses).
+      - bullet: Operador de Montacargas — INFORPROIN (16 horas).
+      - bullet: Panadería Doméstica — INCES (4 meses).
+    Experiencia Adicional:
+      - Trabajo por temporadas en finca/parcela familiar — actividades agrícolas y mantenimiento general. Habilidades transferibles — disciplina, cumplimiento de horarios y trabajo bajo condiciones exigentes.
+    Competencias Clave:
+      - label: Desarrollo
+        details: Python, TypeScript, JavaScript, C#, HTML, CSS, React, Next.js, Flutter/Dart
+      - label: Backend y APIs
+        details: FastAPI, Node.js, Fastify, Express, APIs REST, OpenAPI, autenticación con JWT
+      - label: Datos
+        details: PostgreSQL, MySQL, SQLite, Supabase (RLS), Prisma, SQL, modelado de datos
+      - label: Soporte TI
+        details: diagnóstico de hardware, ensamblaje de PC y laptops, mantenimiento preventivo, Windows, Linux, redes informáticas, atención a usuarios
+      - label: Herramientas y operativas
+        details: Git, GitHub, Vercel, Microsoft Office, Excel, operación de montacargas, control de inventarios, documentación técnica
+      - label: Idiomas
+        details: Español (nativo) — Inglés (B2, conversacional y técnico)
+    Disponibilidad:
+      - Disponibilidad inmediata. Presencial, híbrido o remoto. Abierto a jornada completa, media jornada, contrato, prácticas y posiciones temporales.
+
 design:
   theme: engineeringclassic
   page:
     size: us-letter
-    top_margin: 0.42in
-    bottom_margin: 0.42in
-    left_margin: 0.48in
-    right_margin: 0.48in
+    top_margin: 0.55in
+    bottom_margin: 0.55in
+    left_margin: 0.6in
+    right_margin: 0.6in
     show_footer: false
     show_top_note: false
   typography:
     font_size:
-      body: 9.2pt
+      body: 9.8pt
       name: 22pt
       headline: 9.8pt
       connections: 9pt
       section_titles: 1.15em
   header:
-    photo_width: 2.3cm
-    photo_position: right
     space_below_name: 0.2cm
     space_below_headline: 0.16cm
     space_below_connections: 0.24cm
@@ -102,7 +111,7 @@ design:
 locale:
   language: spanish
 settings:
-  current_date: 2026-11-25
+  current_date: 2026-12-06
   render_command:
     dont_generate_markdown: true
     dont_generate_html: true

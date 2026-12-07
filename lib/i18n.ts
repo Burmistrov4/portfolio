@@ -36,14 +36,14 @@ export const COPY = {
       eyebrow: 'Sobre mí',
       title: 'Análisis de Sistemas, software y soporte',
       p1: 'Soy estudiante de 5.º semestre de Análisis de Sistemas en el IUTEPI (Valencia, Carabobo). Empecé en tecnología por el lado del hardware: desde 2021 hago diagnóstico, mantenimiento y ensamblaje de equipos de forma independiente, y de ahí pasé al desarrollo de software.',
-      p2: 'Hoy construyo aplicaciones completas: modelo los datos, escribo la API, armo la interfaz y la despliego. Actualmente desarrollo en equipo un sistema de gestión académica para el CFS Nacional de Soldadura "Rafael Urdaneta" del INCES La Isabelica, con tutoría académica.',
+      p2: 'Hoy construyo aplicaciones completas: modelo los datos, escribo la API, armo la interfaz y la despliego. Actualmente desarrollo yo solo, de punta a punta, un sistema de gestión académica para el CFS Nacional de Soldadura "Rafael Urdaneta" del INCES La Isabelica, con supervisión académica mínima.',
       p3: 'Busco mi primera oportunidad formal en desarrollo de software, análisis de sistemas o soporte TI. Tengo disponibilidad inmediata, presencial en Valencia o en remoto.',
       howTitle: 'Cómo trabajo',
       howItems: [
         'Entiendo el problema antes de escribir código: modelo los datos y las reglas del negocio primero.',
         'Entrego funcionando: cada proyecto tiene demo, arquitectura documentada o repositorio verificable.',
         'Pruebo lo que construyo (unitarias, integración y base de datos) y documento las decisiones técnicas.',
-        'Trabajo en equipo y con tutoría: colaboro con tres compañeros y una tutora en el desarrollo de un sistema académico real.',
+        'Asumo proyectos completos de punta a punta: en el sistema académico real del INCES diseño y desarrollo solo el modelo de datos, la API, la aplicación, la autenticación y las pruebas.',
       ],
     },
     stack: {
@@ -117,14 +117,14 @@ export const COPY = {
       eyebrow: 'About me',
       title: 'Systems Analysis, Software & IT Support',
       p1: 'I am a 5th-semester Systems Analysis student at IUTEPI (Valencia, Venezuela). I started in tech through hardware: since 2021 I have handled PC/laptop diagnostics, repair, and assembly independently before expanding into full-stack software engineering.',
-      p2: 'Today I build end-to-end systems: data modeling, typed APIs, responsive interfaces, and cloud deployment. I am currently working in a 4-student team with academic supervision on an academic management LMS for the INCES La Isabelica National Welding Center.',
+      p2: 'Today I build end-to-end systems: data modeling, typed APIs, responsive interfaces, and cloud deployment. I am currently building, solo and end to end, an academic management LMS for the INCES La Isabelica National Welding Center, with minimal academic supervision.',
       p3: 'I am seeking my first formal opportunity in software development, systems analysis, or IT support — immediately available remotely or on-site.',
       howTitle: 'How I work',
       howItems: [
         'Model the domain and business rules before writing application code.',
         'Ship working software: every flagship project includes live demos, repos, or documented architecture.',
         'Test across layers (unit, integration, database) and document technical trade-offs.',
-        'Collaborate effectively in teams with versioned migrations and clear API contracts.',
+        'Own projects end to end: on the real INCES academic system I design and build the data model, API, app, authentication and tests on my own, with versioned migrations and clear API contracts.',
       ],
     },
     stack: {

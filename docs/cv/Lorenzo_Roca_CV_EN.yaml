@@ -1,11 +1,10 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
 cv:
   name: Lorenzo Roca
-  headline: Systems Analysis Student (5th Semester) · Full-Stack Developer & IT Support
+  headline: Systems Analysis Student | Software Development | IT Support
   location: Valencia, Carabobo, Venezuela
   email: lorenzoroca333@gmail.com
   phone: "+584124661379"
-  photo: profile.png
   website: https://lorenzoroca.vercel.app/
   social_networks:
     - network: LinkedIn
@@ -14,82 +13,92 @@ cv:
       username: Burmistrov4
   sections:
     Professional Summary:
-      - 5th-semester Systems Analysis student at IUTEPI with experience since 2021 in PC/laptop hardware & software support and full-stack delivery across four real software projects. Skilled in **Python, TypeScript, React, Next.js, FastAPI, Flutter, and PostgreSQL/MySQL**, applying schema validation, JWT authentication, and automated testing. Immediately available for remote, hybrid, or on-site roles.
-    Technical Experience:
-      - company: Independent Practice
-        position: IT Support & Hardware Maintenance Technician
+      - 5th-semester Systems Analysis student at IUTEPI with hands-on technical experience built since 2021 — independent PC/laptop support and maintenance, plus four real software projects — a logistics platform deployed and in use, an academic management system for INCES with a database and automated tests, a hardware-store management system and an equipment-loan platform. I work with **Python, TypeScript, React, Next.js, FastAPI, PostgreSQL/MySQL, Git** and deployment, as well as hardware diagnostics, operating systems and networking. Looking for my first formal job opportunity. Available immediately, on-site, hybrid or remote.
+    Technical Experience & Projects:
+      - company: Independent projects
+        position: IT Support & Hardware Maintenance
         start_date: 2021-01
         end_date: present
-        location: Valencia, Venezuela
+        location: Valencia, Carabobo
         highlights:
-          - Structured diagnostics of hardware and software failures on desktops and laptops, preventive maintenance, and component replacement.
-          - Windows and Linux OS installation, local network troubleshooting, and end-user technical support.
-    Selected Projects:
-      - name: "[INCES LMS — Academic Management System](https://lorenzoroca.vercel.app)"
+          - Diagnosis and maintenance of computers and laptops — component checks, hardware and software faults, preventive maintenance.
+          - Installation and configuration of operating systems and adjustments to each user's needs.
+          - User support and structured diagnosis to identify root causes before fixing.
+      - company: "[Academic Management System (INCES LMS)](https://lorenzoroca.vercel.app/#proyectos)"
+        position: Capstone project · IUTEPI
         date: 2026 – present
-        location: Academic Team Project · IUTEPI
         highlights:
-          - Web/mobile LMS built in a 4-student team with academic supervision for the Rafael Urdaneta National Welding Center (INCES).
-          - "**Stack:** Flutter/Dart, Node.js/TypeScript API (Fastify + Zod), Supabase/PostgreSQL (RLS & triggers), JWT Auth, and Cloudflare R2 presigned URLs."
-          - Generated OpenAPI 3.1 contract from validation schemas, versioned SQL migrations, and automated frontend, backend, and database test suites.
-      - name: "[Vzla Cargo Hub — Logistics Quoting Platform](https://lorenzoroca.vercel.app)"
+          - LMS and management system for the Rafael Urdaneta National Welding Center (INCES La Isabelica), built **solo, end to end**, with minimal academic supervision.
+          - "**Stack:** Flutter/Dart, Node.js/TypeScript API (Fastify + Zod), Supabase/PostgreSQL with RLS and triggers, Supabase Auth (JWT) and Cloudflare R2 with presigned URLs."
+          - Automated frontend, backend and database tests; OpenAPI 3.1 contract generated from schemas; versioned SQL migrations.
+      - company: "[Logistics Management Platform (Vzla Cargo Hub)](https://lorenzoroca.vercel.app/#proyectos)"
+        position: Independent project · In production
         date: Apr – Sep 2026
-        location: Independent Project · Deployed
         highlights:
-          - Production web platform for sea and air freight quoting using weight, volume, and carrier-specific pricing rules.
-          - "**Next.js/TypeScript** frontend on Vercel paired with a decoupled **Python/FastAPI** tariff service on Supabase with automated validation tests."
-      - name: "[TechLoan — Equipment Reservation & Audit System](https://lorenzoroca.vercel.app)"
+          - Web platform for sea and air freight quotes, deployed and in use.
+          - Next.js/TypeScript frontend and Python/FastAPI backend with Supabase — freight logic by weight, volume and courier rules; validations and tests.
+      - company: "[Technology Reservation & Loan Management (TechLoan)](https://lorenzoroca.vercel.app/#proyectos)"
+        position: Academic project · Programming III
         date: Oct 2026
-        location: Academic Project · Programming III
         highlights:
-          - Offline-capable booking and lending platform in **Python/Flask 3.1, SQLite3, and Jinja2** with overlap prevention, KPIs, and audit logs.
-          - Layered architecture, **scrypt** password hashing, CSRF protection, role-based access control, and integration tests.
-      - name: "[Adrialga — Hardware Store POS & Inventory System](https://lorenzoroca.vercel.app)"
+          - Reservation and loan platform for technology resources with a metrics dashboard, history and audit log.
+          - Python/Flask 3.1 with SQLite3 and Jinja2 — scrypt password hashing, CSRF tokens and role-based permissions; layered architecture and integration tests.
+      - company: "[Hardware Store Management System (Adrialga)](https://lorenzoroca.vercel.app/#proyectos)"
+        position: Academic project · Systems Analysis II
         date: Sep – Oct 2026
-        location: Academic Project · Systems Analysis II
         highlights:
-          - POS, cash register, inventory, and supplier modules featuring transactional workflows, testing, and phased engineering docs.
-          - "**Flutter** frontend, **Node.js/Express** backend with Prisma on **MySQL**, and a **Python/FastAPI** microservice."
+          - POS, cash register, inventory and supplier modules — transactions, tests and phased documentation.
+          - Flutter frontend; Node.js/Express backend with Prisma on MySQL; Python/FastAPI microservice.
     Education:
       - institution: IUTEPI (University Institute of Technology)
-        area: Systems Analysis (5th Semester, in progress)
-        degree: Associate / TSU
-        date: in progress
-        location: Valencia, Venezuela
-      - institution: Instituto Keys
-        area: PC Assembly & Computer Networking (6 months)
-        degree: Certificate
-        date: completed
-        location: Valencia, Venezuela
-    Skills & Languages:
-      - label: Languages & Frontend
-        details: Python, TypeScript, JavaScript, Dart, C#, SQL, HTML, CSS, React, Next.js, Flutter, Tailwind CSS, Three.js
-      - label: Backend & Databases
-        details: FastAPI, Node.js, Fastify, Express, Flask, REST APIs, OpenAPI 3.1, JWT, PostgreSQL, MySQL, SQLite, Supabase (RLS), Prisma
-      - label: Infrastructure & Support
-        details: Git, GitHub, Vercel, Cloudflare R2, Docker, Windows, Linux, networking, hardware diagnostics
-      - label: Languages & Availability
-        details: Spanish (Native) · English (B2 technical & conversational) · Immediate availability (Remote / Hybrid / On-site)
+        area: Systems Analysis
+        degree: Associate (TSU)
+        date: 5th semester, in progress
+        location: Valencia, Carabobo
+      - institution: U.E. Ana María Campos
+        area: High School Diploma (Sciences)
+        date: "2018"
+    Additional Training:
+      - bullet: PC Assembly & Computer Networking — Instituto Keys (6 months).
+      - bullet: Basic Computing — Centro de Contadores (4 months).
+      - bullet: Forklift Operator — INFORPROIN (16 hours).
+      - bullet: Home Bakery — INCES (4 months).
+    Additional Experience:
+      - Seasonal work on a family farm — agricultural tasks and general maintenance. Transferable skills — discipline, punctuality and working under demanding conditions.
+    Key Skills:
+      - label: Development
+        details: Python, TypeScript, JavaScript, C#, HTML, CSS, React, Next.js, Flutter/Dart
+      - label: Backend & APIs
+        details: FastAPI, Node.js, Fastify, Express, REST APIs, OpenAPI, JWT authentication
+      - label: Data
+        details: PostgreSQL, MySQL, SQLite, Supabase (RLS), Prisma, SQL, data modeling
+      - label: IT Support
+        details: hardware diagnostics, PC and laptop assembly, preventive maintenance, Windows, Linux, networking, user support
+      - label: Tools & operations
+        details: Git, GitHub, Vercel, Microsoft Office, Excel, forklift operation, inventory control, technical documentation
+      - label: Languages
+        details: Spanish (native) — English (B2, conversational and technical)
+    Availability:
+      - Available immediately. On-site, hybrid or remote. Open to full-time, part-time, contract, internships and temporary positions.
+
 design:
   theme: engineeringclassic
   page:
     size: us-letter
-    top_margin: 0.42in
-    bottom_margin: 0.42in
-    left_margin: 0.48in
-    right_margin: 0.48in
+    top_margin: 0.55in
+    bottom_margin: 0.55in
+    left_margin: 0.6in
+    right_margin: 0.6in
     show_footer: false
     show_top_note: false
   typography:
     font_size:
-      body: 9.2pt
+      body: 9.8pt
       name: 22pt
       headline: 9.8pt
       connections: 9pt
       section_titles: 1.15em
   header:
-    photo_width: 2.3cm
-    photo_position: right
     space_below_name: 0.2cm
     space_below_headline: 0.16cm
     space_below_connections: 0.24cm
@@ -102,7 +111,7 @@ design:
 locale:
   language: english
 settings:
-  current_date: 2026-11-25
+  current_date: 2026-12-06
   render_command:
     dont_generate_markdown: true
     dont_generate_html: true
