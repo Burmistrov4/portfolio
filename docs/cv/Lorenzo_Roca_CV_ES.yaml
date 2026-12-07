@@ -2,9 +2,10 @@
 cv:
   name: Lorenzo Roca
   headline: Estudiante de Análisis de Sistemas | Desarrollo de Software | Soporte TI
-  location: Valencia, Carabobo, Venezuela
+  location: Flor Amarillo, Valencia, Carabobo, Venezuela
   email: lorenzoroca333@gmail.com
   phone: "+584124661379"
+  photo: profile.png
   website: https://lorenzoroca.vercel.app/
   social_networks:
     - network: LinkedIn
@@ -99,6 +100,8 @@ design:
       connections: 9pt
       section_titles: 1.15em
   header:
+    photo_width: 2.3cm
+    photo_position: right
     space_below_name: 0.2cm
     space_below_headline: 0.16cm
     space_below_connections: 0.24cm
